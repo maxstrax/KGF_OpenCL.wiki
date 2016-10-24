@@ -4,7 +4,7 @@ This library was created as part of an MSc project on OpenCL in Heriot-Watt univ
 
 ##Library structure
 
-This library is separated in 2 main sections. The first (KGF_API_OpenCL) is a low level API that actually performs the OpenCL calls and wraps around them to provide a more data-driven structure (using structs to hold most of the api information and functions to populate/utilize the data in those structs). This section provides facilities for loading a kernel at runtime, with the additional performance hit, as well as feeding the kernel code from a string. The first section is targeting low level control over OpenCL with regards to performance tuning.
+This library is separated in 2 main sections. The first (KGF_API_OpenCL) is a low level API that actually performs the OpenCL calls and wraps around them to provide a more data-driven structure (using structs to hold most of the api information and functions to populate/utilize the data in those structs). This section provides facilities for loading a kernel from a file at run-time, with the additional performance hit, as well as feeding the kernel code from a string. The first section is targeting low level control over OpenCL with regards to performance tuning.
 
 The second section (KGF_OpenCL_easy) further wraps OpenCL functionality, by providing structs that enclose most of the data required in the first section and functions that group the calls to the functions of the first section. The second section is targeting better ease of use and rapid prototyping rather than performance. It requires the kernels to be loaded from a file at runtime, to ease editing.
 
